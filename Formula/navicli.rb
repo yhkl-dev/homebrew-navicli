@@ -5,15 +5,15 @@
 class Navicli < Formula
   desc "A lightweight command line music player for Navidrome"
   homepage "https://github.com/yhkl-dev/NaviCLI"
-  version "2.2.5"
+  version "2.2.6"
   license "MIT"
 
   depends_on "mpv"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/yhkl-dev/NaviCLI/releases/download/v2.2.5/navicli-darwin-arm64.tar.gz"
-    sha256 "e3d0718cd30243effd0fe2a60f682490e6a6a6a59590248b66ccd381ee7ca629"
+    url "https://github.com/yhkl-dev/NaviCLI/releases/download/v2.2.6/navicli-darwin-arm64.tar.gz"
+    sha256 "a9ce0fc1ae2a683b82ae4d0baa0fc25018c44e9ee052008cc8a0e838d3a60ff4"
 
     define_method(:install) do
       bin.install "navicli"
